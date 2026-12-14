@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Atria Commercial. Office, showroom and warehouse space in Dhaka with size, level, parking and price up front.">
+<title>Atria Commercial: office and retail space in Dhaka</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%23111214%22%2F%3E%3Cpath%20d%3D%22M6%2026V6h20v20h-7v-9h-6v9z%22%20fill%3D%22%23fff%22%2F%3E%3Crect%20x%3D%2213%22%20y%3D%229%22%20width%3D%226%22%20height%3D%225%22%20fill%3D%22%238b8e94%22%2F%3E%3C%2Fsvg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Atria Commercial: know the floor before you visit">
+<meta property="og:description" content="Office, showroom and warehouse space in Dhaka with size, level, parking and price up front.">
+<meta property="og:image" content="assets/ai/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&text=%E0%A7%B3&display=swap">
+<style>
+:root{
+  --bg:#fff;--surface:#fff;--ink:#111214;--ink-hover:#3a3c40;--muted:#55585d;--line:#dcdde0;
+  --on-dark-muted:#c3c5c9;--dark-line:#35373c;
+  --error:#a32a1e;--focus:#1d5fd6;
+  --r-control:6px;--r-panel:10px;
+  --fast:160ms;--base:240ms;--slow:520ms;--ease:cubic-bezier(.22,1,.36,1);
+  --gutter:clamp(16px,4vw,56px);--header:72px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header) + 16px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 Archivo,"Noto Sans Bengali","Segoe UI",Arial,sans-serif;font-stretch:100%}
+img{display:block;max-width:100%;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{margin:0;font-stretch:115%;font-weight:650;line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(2.6rem,4.6vw,4.6rem)}
+h2{font-size:clamp(2rem,3.6vw,3.25rem)}
+h3{font-size:1.375rem}
+p{margin:0;text-wrap:pretty;max-width:65ch}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+input[type=date]:focus-within{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{width:min(100% - 2 * var(--gutter),1320px);margin-inline:auto}
+.skip{position:absolute;left:12px;top:-80px;z-index:60;background:var(--surface);padding:12px 16px}
+.skip:focus{top:12px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:1px solid transparent;border-radius:var(--r-control);background:var(--ink);color:#fff;font-weight:600;text-decoration:none;white-space:nowrap;transition:background-color var(--fast),border-color var(--fast),color var(--fast),transform var(--fast) var(--ease)}
+.btn:hover{background:var(--ink-hover)}
+.btn:active{transform:translateY(1px)}
+.btn.secondary{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.secondary:hover{background:var(--ink);color:#fff}
+.btn.on-dark{background:transparent;color:#fff;border-color:#fff}
+.btn.on-dark:hover{background:#fff;color:var(--ink)}
+.textbtn{min-height:44px;padding:0 4px;border:0;background:none;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+
+/* Header: website navigation */
+.header{position:fixed;inset:0 0 auto;z-index:30;background:var(--surface);border-bottom:1px solid var(--line);transition:background-color var(--base),border-color var(--base),color var(--base)}
+.header.over{background:transparent;border-bottom-color:transparent;color:#fff}
+.header.over .nav a:hover,.header.over .nav a:focus-visible{border-bottom-color:#fff}
+.header.over .btn{color:#fff;border-color:#fff}
+.header.over .btn:hover{background:#fff;color:var(--ink)}
+.header.over .menu-btn{background:transparent;border-color:#fff;color:#fff}
+.header .wrap{min-height:var(--header);display:flex;align-items:center;gap:32px}
+.logo{display:inline-flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;font-stretch:125%;font-weight:700;font-size:1.25rem;letter-spacing:-.01em;white-space:nowrap}
+.logo svg{width:30px;height:30px;flex:none}
+.logo span{font-stretch:100%;font-weight:400}
+.nav{display:flex;gap:4px;margin-right:auto}
+.nav a{display:grid;place-items:center;min-height:44px;padding:0 14px;text-decoration:none;font-weight:500;border-bottom:2px solid transparent;transition:border-color var(--fast)}
+.nav a:hover,.nav a:focus-visible{border-bottom-color:var(--ink)}
+.header .btn{min-height:44px;padding:0 18px}
+.menu-btn{display:none;flex:none;white-space:nowrap;margin-left:auto;min-width:44px;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:var(--r-control);background:var(--surface);font-weight:600}
+
+/* Hero */
+.hero{position:relative;display:flex;align-items:center;justify-content:center;min-height:max(640px,min(900px,100svh));padding:calc(var(--header) + 48px) var(--gutter) 64px;background:var(--ink);color:#fff;text-align:center;isolation:isolate}
+.hero>img{position:absolute;inset:0;z-index:-2;object-position:center 60%;filter:brightness(1.12)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,9,11,.58) 0,rgba(8,9,11,.4) 45%,rgba(8,9,11,.38) 100%)}
+.hero-copy{width:min(100%,860px)}
+.hero h1{max-width:15ch;margin-inline:auto}
+.hero-copy>p{max-width:52ch;margin:20px auto 0;font-size:1.125rem}
+.search{margin:36px auto 0;padding:16px;max-width:780px;border-radius:var(--r-panel);background:var(--surface);color:var(--ink);text-align:left}
+.seg{display:flex;gap:0;margin:0 0 12px;padding:0;border:0}
+.seg label{flex:1;position:relative}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg span{display:grid;place-items:center;min-height:44px;border:1px solid var(--line);border-left-width:0;font-weight:600;cursor:pointer;transition:background-color var(--fast),color var(--fast)}
+.seg label:first-of-type span{border-left-width:1px;border-radius:var(--r-control) 0 0 var(--r-control)}
+.seg label:last-of-type span{border-radius:0 var(--r-control) var(--r-control) 0}
+.seg input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}
+.seg input:focus-visible+span{outline:3px solid var(--focus);outline-offset:2px}
+.search-row{display:grid;grid-template-columns:1fr 1fr auto;gap:12px;align-items:end}
+.field label,.label{display:block;margin-bottom:6px;font-size:.875rem;font-weight:600}
+.field input,.field select,.field textarea{width:100%;min-height:48px;padding:10px 12px;border:1px solid #aab2bb;border-radius:var(--r-control);background:var(--surface)}
+.field textarea{min-height:120px;resize:vertical}
+.sell-note{grid-column:1/3;align-self:center;font-size:.875rem;color:var(--muted)}
+
+/* anchor offset comes from html scroll-padding-top */
+.dark{background:var(--ink);color:#fff}
+.ruled{border-top:1px solid var(--line)}
+.center{text-align:center}
+.section{padding:clamp(72px,9vw,128px) 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:40px}
+.head p{color:var(--muted);max-width:42ch}
+
+/* Listings */
+.results{display:flex;align-items:center;gap:16px;flex-wrap:wrap;min-height:44px;margin-bottom:16px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 24px}
+.card button{display:block;width:100%;padding:0;border:0;background:none;text-align:left}
+.card .media{display:block;position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:var(--r-panel);background:#dde0e3}
+.card img{transition:transform var(--slow) var(--ease)}
+.card button:hover img,.card button:focus-visible img{transform:scale(1.04)}
+.deal{position:absolute;left:12px;top:12px;padding:4px 10px;border-radius:4px;background:var(--surface);font-size:.875rem;font-weight:600}
+.card .price{display:block;margin-top:16px;font-stretch:115%;font-weight:650;font-size:1.375rem}
+.card .name{display:block;color:var(--muted)}
+.facts{display:grid;grid-template-columns:minmax(0,1fr) 96px;gap:12px;align-items:center;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.facts>span:first-child{display:grid;grid-template-columns:repeat(2,minmax(0,auto));justify-content:start;gap:4px 16px;font-size:.875rem}
+@media (max-width:420px){.facts{grid-template-columns:minmax(0,1fr) 80px}.facts>span:first-child{grid-template-columns:minmax(0,1fr)}}
+.plate{display:block;width:100%;height:auto}
+.plate .shell{fill:none;stroke:var(--ink);stroke-width:2}
+.plate .let{fill:var(--ink);fill-opacity:.14;stroke:var(--ink);stroke-width:1}
+.plate .core{fill:var(--ink)}
+.plate .wet{fill:none;stroke:var(--ink);stroke-width:1;stroke-dasharray:3 2}
+.card .open{display:block;margin-top:8px;min-height:32px;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.empty{padding:40px 24px;border:1px dashed #aab2bb;border-radius:var(--r-panel);text-align:center}
+.empty p{margin:0 auto 16px}
+.view-all{display:flex;justify-content:flex-end;margin-top:40px}
+
+/* About: pinned scroll scene. Without JS everything is fully visible. */
+.about{background:var(--surface)}
+.about-stage{padding:clamp(64px,8vw,112px) 0}
+.about-text{width:min(100% - 2 * var(--gutter),900px);margin:0 auto;text-align:center}
+.about-text h2 span{display:inline-block}
+.about-text p{margin:16px auto 0;color:var(--muted);max-width:54ch}
+.checks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 24px;width:min(100% - 2 * var(--gutter),1080px);margin:48px auto 0;padding:0;list-style:none}
+.checks img{height:clamp(110px,19svh,200px);border-radius:var(--r-panel);background:#dde0e3}
+.checks h3{margin-top:12px;font-size:1.125rem}
+.checks p{margin-top:4px;color:var(--muted);font-size:.875rem}
+.about.motion{height:150svh}
+.about.motion .about-stage{position:sticky;top:var(--header);height:calc(100svh - var(--header));overflow:hidden;padding:clamp(32px,6svh,72px) 0 0;display:flex;flex-direction:column}
+.about.motion .checks{margin-top:clamp(20px,4svh,48px);row-gap:clamp(16px,2.5svh,32px)}
+.about.motion .checks li{will-change:transform,opacity}
+
+/* Approach */
+.approach{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);align-items:center}
+.approach-media{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:var(--r-panel);background:#dde0e3}
+.approach-media img{position:absolute;inset:0;opacity:0;transition:opacity var(--slow) var(--ease)}
+.approach-media img.active{opacity:1}
+.steps{list-style:none;margin:32px 0 0;padding:0;counter-reset:step}
+.steps button{display:grid;grid-template-columns:40px 1fr;gap:12px;width:100%;min-height:64px;padding:16px 0;border:0;border-top:1px solid var(--line);background:none;text-align:left}
+.steps button::before{counter-increment:step;content:counter(step);display:grid;place-items:center;width:32px;height:32px;border:1px solid var(--ink);border-radius:50%;font-weight:600;font-size:.875rem;transition:background-color var(--base),color var(--base)}
+.steps button[aria-pressed="true"]::before{background:var(--ink);color:#fff}
+.steps strong{display:block;font-size:1.125rem}
+.steps small{display:block;font-size:1rem;color:var(--muted)}
+
+/* Approach on black */
+.dark .steps button{border-top-color:var(--dark-line);color:#fff}
+.dark .steps small{color:var(--on-dark-muted)}
+.dark .steps button::before{border-color:#fff}
+.dark .steps button[aria-pressed="true"]::before{background:#fff;color:var(--ink)}
+.dark .approach-media{background:#26282c}
+
+/* Seller */
+.seller .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);align-items:center}
+.seller p{margin-top:16px;color:var(--muted)}
+.seller dl{margin:32px 0}
+.seller dl div{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.seller dt{font-weight:600}
+.seller dd{margin:0;color:var(--muted)}
+.seller .after{margin:0 0 24px}
+.seller dl{margin-bottom:20px}
+.seller-media{aspect-ratio:4/3;border-radius:var(--r-panel);overflow:hidden;background:#dde0e3}
+
+/* FAQ */
+.faq{max-width:860px}
+.faq h2{text-align:center;margin-bottom:40px}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:72px;padding:12px 0;list-style:none;cursor:pointer;font-weight:600;font-size:1.125rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:36px;height:36px;display:grid;place-items:center;border:1px solid #aab2bb;border-radius:50%;font-weight:400;font-size:1.375rem;transition:background-color var(--fast),color var(--fast),border-color var(--fast)}
+.faq details[open] summary::after{content:"\2212"}
+.faq summary:hover::after,.faq summary:focus-visible::after{background:var(--ink);border-color:var(--ink);color:#fff}
+.faq details p{padding:0 56px 24px 0;color:var(--muted)}
+
+/* Request form */
+.request .wrap{max-width:760px}
+.request-head{margin-bottom:40px;text-align:center}
+.request-head p{margin:16px auto 0;color:var(--on-dark-muted)}
+.next{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:32px 0 0;padding:0;list-style:none;counter-reset:next;text-align:left}
+.next li{counter-increment:next;padding-top:12px;border-top:1px solid var(--dark-line);font-size:.875rem;color:var(--on-dark-muted)}
+.next li::before{content:counter(next);display:block;margin-bottom:4px;color:#fff;font-weight:650;font-size:1rem}
+.privacy{margin-top:12px}
+.panel .privacy{color:var(--muted)}
+.direct{margin-top:32px;text-align:center}
+.direct .actions{justify-content:center;margin-top:12px}
+.direct .note{margin:12px auto 0;color:var(--on-dark-muted)}
+.panel{padding:clamp(20px,3vw,32px);border:1px solid var(--line);border-radius:var(--r-panel);background:var(--surface);color:var(--ink)}
+.chosen{display:grid;grid-template-columns:96px 1fr auto;gap:16px;align-items:center;margin-bottom:24px;padding:12px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-control)}
+.chosen img{height:72px;border-radius:4px}
+.chosen-note{margin-bottom:20px;padding:12px;border:1px solid var(--ink);border-radius:var(--r-control);font-size:.875rem}
+.chosen strong,.chosen span{display:block}
+.chosen span{font-size:.875rem;color:var(--muted)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px 16px}
+.full{grid-column:1/-1}
+.error{margin-top:6px;color:var(--error);font-size:.875rem}
+[aria-invalid="true"]{border-color:var(--error)!important}
+.note{font-size:.875rem;color:var(--muted)}
+.panel>form>.btn{margin-top:24px}
+.review{margin:16px 0}
+.review div{display:grid;grid-template-columns:130px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.review dt{color:var(--muted)}
+.review dd{margin:0;overflow-wrap:anywhere}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.done{border-left:0}
+.done p{margin-top:12px;overflow-wrap:anywhere}
+.done .btn{margin-top:24px}
+
+/* Footer */
+.footer{padding:72px 0 24px;background:var(--surface)}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+.footer p{margin-top:16px;color:var(--muted);max-width:36ch}
+.footer h2{font-size:1rem;font-stretch:100%;margin-bottom:8px}
+.footer ul{list-style:none;margin:0;padding:0}
+.footer li a{display:flex;align-items:center;min-height:44px;color:var(--muted);text-decoration:none}
+.footer li a:hover,.footer li a:focus-visible{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.footer-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:56px;padding-top:24px;border-top:1px solid var(--line);font-size:.875rem;color:var(--muted)}
+
+/* Space detail */
+dialog{width:min(1080px,100% - 32px);max-height:calc(100svh - 32px);padding:0;border:0;border-radius:var(--r-panel);color:var(--ink);overflow:auto}
+dialog::backdrop{background:rgba(12,16,21,.78)}
+.detail{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.detail-media{padding:16px;background:#f2f2f3}
+@media (min-width:961px){.detail-media{position:sticky;top:0;align-self:start;background:var(--surface)}}
+.detail-main{position:relative;aspect-ratio:4/3;border-radius:var(--r-control);overflow:hidden;background:#dde0e3}
+.thumbs{display:flex;gap:8px;margin-top:8px}
+.thumbs button{width:96px;height:68px;padding:0;border:2px solid transparent;border-radius:var(--r-control);overflow:hidden;background:none}
+.thumbs button[aria-pressed="true"]{border-color:var(--ink)}
+.detail-copy{padding:24px}
+.detail-top{display:flex;justify-content:space-between;gap:12px;align-items:start}
+.close{flex:none;min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:var(--r-control);background:var(--surface);font-size:1.5rem;line-height:1}
+.detail-price{margin:8px 0 16px;font-stretch:115%;font-weight:650;font-size:1.375rem}
+.detail-copy h4{margin:16px 0 6px;font-size:1rem}
+.spec{margin:0 0 16px}
+.spec div{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:8px 0;border-top:1px solid var(--line)}
+.spec dt{color:var(--muted)}
+.spec dd{margin:0}
+.plate-block{display:grid;grid-template-columns:150px 1fr;gap:16px;align-items:center;margin-bottom:20px}
+.plate-block ul{list-style:none;margin:0;padding:0;font-size:.875rem;color:var(--muted)}
+.detail-copy>.btn{width:100%;position:sticky;bottom:12px}
+img.broken{opacity:0}
+.stick{display:none}
+@media (max-width:640px){.stick{display:block;position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px var(--gutter) calc(10px + env(safe-area-inset-bottom));background:var(--surface);border-top:1px solid var(--line)}}
+
+@media (max-width:1100px){
+  .nav a{padding:0 8px}
+  .header .wrap{gap:16px}
+  .search-row{grid-template-columns:1fr 1fr}
+  .search-row .btn{grid-column:1/-1}
+}
+@media (max-width:960px){
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;padding:8px var(--gutter) 16px;background:var(--surface);border-bottom:1px solid var(--line)}
+  .nav.open{display:flex}
+  .nav a{place-items:center start;min-height:48px}
+  .menu-btn{display:block}
+  .header .btn{display:none}
+  .nav a.list-link{display:grid}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .approach,.seller .wrap,.detail{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:repeat(3,1fr)}
+  .footer-grid>div:first-child{grid-column:1/-1}
+}
+@media (min-width:961px){.nav a.list-link{display:none}}
+@media (max-width:1199px){
+  .hero{min-height:0;padding-top:calc(var(--header) + 32px);padding-bottom:0;flex-direction:column;justify-content:flex-start}
+  .hero>img{position:static;z-index:0;order:2;flex:none;width:calc(100% + 2 * var(--gutter));max-width:none;height:clamp(300px,56vw,460px);margin-top:32px;object-position:80% 70%}
+  .hero::after{display:none}
+}
+@media (min-width:1200px){.hero>img{object-position:20% 60%}.search{max-width:700px}}
+@media (min-width:1200px) and (max-width:1359px){.search{max-width:640px}.hero{overflow:hidden}.hero>img{width:114%;max-width:none;object-position:0 60%}}
+@media (max-width:640px){
+  h1{font-size:2.35rem}
+  .head{display:block;margin-bottom:24px}
+  .head p{margin-top:12px}
+  .hero-copy>p{font-size:1rem}
+  .search{margin-top:24px}
+  .search{padding:12px}
+  .search-row,.form-grid,.next{grid-template-columns:1fr}
+  .sell-note{grid-column:auto}
+  .btn{width:100%;white-space:normal;text-align:center}
+  .grid{grid-template-columns:1fr}
+  .grid:not(.all) .card:nth-child(n+4){display:none}
+  .checks{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px;margin-top:32px}
+  .checks img{height:120px}
+  .checks h3{font-size:1rem}
+  .seller dl div{grid-template-columns:1fr;gap:4px}
+  .faq details p{padding-right:0}
+  .chosen{grid-template-columns:72px 1fr}
+  .chosen .textbtn{grid-column:1/-1;justify-self:start}
+  .review div,.spec div{grid-template-columns:1fr;gap:2px}
+  .actions .btn{flex:1 1 100%}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .plate-block{grid-template-columns:120px 1fr}
+}
+@media (max-width:360px){.logo{font-size:1.0625rem;gap:8px}.logo svg{width:26px;height:26px}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="#" data-site>
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 29V3h26v26h-9V17h-8v12z" fill="currentColor"/><rect x="12" y="7" width="8" height="6" fill="#8b8e94"/></svg>
+      ATRIA <span>Commercial</span>
+    </a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a href="#" data-site>Buy</a>
+      <a href="#" data-site>Lease</a>
+      <a href="#" data-site>Sell</a>
+      <a href="#" data-site>About</a>
+      <a href="#" data-site>Contact</a>
+      <a href="#" data-site class="list-link">List your property</a>
+    </nav>
+    <a class="btn secondary" href="#" data-site>List your property</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="hero" aria-labelledby="hero-title">
+  <img src="assets/ai/hero-office.jpg" alt="A consultant showing a Dhaka office floor to a client at dusk" fetchpriority="high">
+  <div class="hero-copy">
+    <h1 id="hero-title">Know the floor before you visit.</h1>
+    <p>Office, showroom and warehouse space in Dhaka, with size, level, parking and price up front.</p>
+    <form class="search" id="search">
+      <fieldset class="seg">
+        <legend class="sr">What do you want to do?</legend>
+        <label><input type="radio" name="deal" value="lease" checked><span>Lease</span></label>
+        <label><input type="radio" name="deal" value="buy"><span>Buy</span></label>
+        <label><input type="radio" name="deal" value="sell"><span>Sell</span></label>
+      </fieldset>
+      <div class="search-row">
+        <div class="field" id="f-area"><label for="s-area">Area</label>
+          <select id="s-area"><option value="all">All areas</option><option>Gulshan</option><option>Banani</option><option>Dhanmondi</option><option>Motijheel</option><option>Tejgaon</option></select></div>
+        <div class="field" id="f-budget"><label for="s-budget">Budget</label><select id="s-budget"></select></div>
+        <p class="sell-note" id="sell-note" hidden>Tell us about your building and ask for a valuation.</p>
+        <button class="btn" type="submit" id="s-submit">Show spaces</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="section" id="spaces" aria-labelledby="spaces-title">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="spaces-title">Featured spaces</h2>
+      <p>Compare price, size, level and parking side by side. Open a space to see its floor plate.</p>
+    </div>
+    <div class="results" id="results" role="status" hidden><span id="results-text"></span><button class="textbtn" type="button" id="show-all">Clear filters</button></div>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden>
+      <p>No featured space matches that area and budget. Clear the filters, or tell us what you need.</p>
+      <div class="actions" style="justify-content:center"><button class="btn secondary" type="button" id="empty-clear">Clear filters</button><button class="btn" type="button" id="empty-request">Describe what you need</button></div>
+    </div>
+    <div class="view-all"><a class="btn secondary" href="#" data-site>View all spaces</a></div>
+  </div>
+</section>
+
+<section class="about ruled" id="about" aria-labelledby="about-title">
+  <div class="about-stage">
+    <div class="about-text">
+      <h2 id="about-title">What you can check before a visit</h2>
+      <p>Six things decide whether a floor works day to day. Open any space above to see all six, then check them on your visit.</p>
+    </div>
+    <ul class="checks">
+      <li><img src="assets/ai/check-lift.jpg" alt="Lift lobby with two stainless steel doors" loading="lazy" decoding="async"><h3>Lifts</h3><p>Count, capacity and whether one carries goods.</p></li>
+      <li><img src="assets/ai/check-power.jpg" alt="Backup generator being checked by a technician" loading="lazy" decoding="async"><h3>Power backup</h3><p>What the generator runs and who pays for fuel.</p></li>
+      <li><img src="assets/ai/check-parking.jpg" alt="Covered parking bay with a ramp" loading="lazy" decoding="async"><h3>Parking</h3><p>Reserved spaces, visitor parking and ramp access.</p></li>
+      <li><img src="assets/ai/check-daylight.jpg" alt="Office windows letting daylight onto an empty floor" loading="lazy" decoding="async"><h3>Daylight and air</h3><p>Which sides have windows and whether they open.</p></li>
+      <li><img src="assets/ai/check-fire.jpg" alt="Emergency stair door with a fire extinguisher" loading="lazy" decoding="async"><h3>Fire safety</h3><p>A second stair, extinguishers and clear exit routes.</p></li>
+      <li><img src="assets/ai/check-toilet.jpg" alt="Office pantry with a sink and counter" loading="lazy" decoding="async"><h3>Toilets and pantry</h3><p>How many there are, who shares them and the water supply.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section dark" aria-labelledby="approach-title">
+  <div class="wrap approach">
+    <div class="approach-media">
+      <img class="active" src="assets/ai/process-1.jpg" alt="Consultant and client studying a floor plan" loading="lazy">
+      <img src="assets/ai/process-2.jpg" alt="Consultant measuring an empty office floor" loading="lazy">
+      <img src="assets/ai/process-3.jpg" alt="Consultant and client agreeing the next step" loading="lazy">
+    </div>
+    <div>
+      <h2 id="approach-title">Three steps to a decision</h2>
+      <ol class="steps">
+        <li><button type="button" aria-pressed="true"><span><strong>Set the brief</strong><small>Headcount, customers, location, budget and the date you need to move.</small></span></button></li>
+        <li><button type="button" aria-pressed="false"><span><strong>Walk the floor</strong><small>Visit with your team and try the commute at office hours.</small></span></button></li>
+        <li><button type="button" aria-pressed="false"><span><strong>Agree the terms</strong><small>Compare rent or price, service charges, advance and handover date.</small></span></button></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="section seller" aria-labelledby="seller-title">
+  <div class="wrap">
+    <div>
+      <h2 id="seller-title">Selling a commercial property?</h2>
+      <p>Start with a valuation request. Have these ready so the first conversation is useful.</p>
+      <dl>
+        <div><dt>The space</dt><dd>Location, floor area, level and current use.</dd></div>
+        <div><dt>Papers</dt><dd>Ownership documents and approved building plan.</dd></div>
+        <div><dt>Timing</dt><dd>When you want to sell and whether it is tenanted.</dd></div>
+      </dl>
+      <p class="after">After you ask, we call, visit to review the property and papers, then send a valuation in writing.</p>
+      <button class="btn" type="button" data-request="sell">Request a valuation</button>
+    </div>
+    <div class="seller-media"><img src="assets/ai/seller.jpg" alt="Building owner and consultant looking up at a brick commercial building" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="section ruled" aria-labelledby="faq-title">
+  <div class="wrap faq">
+    <h2 id="faq-title">Before you decide</h2>
+    <div>
+      <details name="faq" open><summary>Is the listed size the usable area?</summary><p>No. The listed figure is the floor area of the unit. Open a space to see its usable area, and ask about the common-area share.</p></details>
+      <details name="faq"><summary>What costs come on top of rent?</summary><p>Ask about service charge, utilities, generator fuel, parking fees, advance payment and taxes. Get each one in writing.</p></details>
+      <details name="faq"><summary>Can I change the fit-out?</summary><p>It depends on the owner and the building. List the changes you need and agree them before signing.</p></details>
+      <details name="faq"><summary>I cannot see a space that fits. What now?</summary><p>Describe the area, size and budget you need in the request form below.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section request dark" id="request" aria-labelledby="form-title">
+  <div class="wrap">
+    <div class="request-head">
+      <h2 id="form-title">Request a visit</h2>
+      <p id="form-intro">Tell us how to reach you. You can check every detail before confirming.</p>
+      <ol class="next" id="next-steps" aria-label="What happens after you ask"></ol>
+    </div>
+    <div class="panel">
+      <form id="form" novalidate>
+        <p class="chosen-note" id="chosen-note" role="status" hidden></p>
+        <div class="chosen" id="chosen" hidden>
+          <img id="chosen-img" src="assets/ai/grove-ext-s.jpg" alt="">
+          <div><strong id="chosen-name"></strong><span id="chosen-meta"></span></div>
+          <button class="textbtn" type="button" id="chosen-remove">Remove</button>
+        </div>
+        <div class="form-grid">
+          <div class="field full"><label for="route">I want to</label>
+            <select id="route"><option value="lease">Lease a space</option><option value="buy">Buy a space</option><option value="sell">Sell my property</option></select></div>
+          <div class="field"><label for="name">Your name</label><input id="name" autocomplete="name" maxlength="100" required><p class="error" id="name-error" hidden></p></div>
+          <div class="field"><label for="phone">Phone or WhatsApp</label><input id="phone" type="tel" autocomplete="tel" maxlength="24" required><p class="error" id="phone-error" hidden></p></div>
+          <div class="field"><label for="email">Email (optional)</label><input id="email" type="email" autocomplete="email" maxlength="160"><p class="error" id="email-error" hidden></p></div>
+          <div class="field" id="date-field"><label for="date">Preferred visit date (optional)</label><input id="date" type="date"></div>
+          <div class="field" id="timing-field" hidden><label for="timing">When do you want to sell?</label><select id="timing"><option>Within 3 months</option><option>In 3 to 12 months</option><option>Just want to know the value</option></select></div>
+          <div class="field" id="tenant-field" hidden><label for="tenant">Is it rented out now?</label><select id="tenant"><option>No, it is empty</option><option>Yes, fully</option><option>Partly</option></select></div>
+          <div class="field full"><label for="need" id="need-label">What do you need?</label><textarea id="need" maxlength="600"></textarea><p class="error" id="need-error" hidden></p></div>
+        </div>
+        <button class="btn" type="submit">Review request</button>
+        <p class="note privacy">We use your phone number and email only to answer this request.</p>
+      </form>
+      <div id="review" hidden>
+        <h3 tabindex="-1">Check your request</h3>
+        <dl class="review" id="review-list"></dl>
+        <div class="actions"><button class="btn" type="button" id="confirm">Confirm request</button><button class="btn secondary" type="button" id="edit">Edit details</button></div>
+      </div>
+      <div class="done" id="done" role="status" hidden>
+        <h3 tabindex="-1">Request complete</h3>
+        <p id="done-text"></p>
+        <button class="btn secondary" type="button" id="restart">Start a new request</button>
+      </div>
+    </div>
+    <div class="direct">
+      <p>Prefer to talk first?</p>
+      <div class="actions"><a class="btn on-dark" href="#" data-site>Call +880 1000 000000</a><a class="btn on-dark" href="#" data-site>Message on WhatsApp</a></div>
+    </div>
+  </div>
+</section>
+</main>
+<div class="stick" id="stick" hidden><button class="btn" type="button" id="stick-btn">Request a visit</button></div>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#" data-site>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 29V3h26v26h-9V17h-8v12z" fill="currentColor"/><rect x="12" y="7" width="8" height="6" fill="#8b8e94"/></svg>
+          ATRIA <span>Commercial</span>
+        </a>
+        <p>Commercial property in Dhaka: lease, purchase and sale.</p>
+      </div>
+      <nav aria-label="Properties"><h2>Properties</h2><ul><li><a href="#" data-site>Lease</a></li><li><a href="#" data-site>Buy</a></li><li><a href="#" data-site>Sell</a></li><li><a href="#" data-site>List your property</a></li></ul></nav>
+      <nav aria-label="Company"><h2>Company</h2><ul><li><a href="#" data-site>About</a></li><li><a href="#" data-site>Contact</a></li><li><a href="#" data-site>Careers</a></li></ul></nav>
+      <nav aria-label="Social"><h2>Follow</h2><ul><li><a href="#" data-site>Facebook</a></li><li><a href="#" data-site>Instagram</a></li><li><a href="#" data-site>LinkedIn</a></li><li><a href="#" data-site>X</a></li></ul></nav>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Atria Commercial</span><span>Concept project. Listings and the phone number are illustrative, imagery is AI-generated and the request form sends nothing.</span></div>
+  </div>
+</footer>
+
+<dialog id="detail" aria-labelledby="d-name">
+  <div class="detail">
+    <div class="detail-media">
+      <div class="detail-main"><img id="d-img" src="assets/ai/grove-ext.jpg" alt=""></div>
+      <div class="thumbs" id="d-thumbs"></div>
+    </div>
+    <div class="detail-copy">
+      <div class="detail-top"><h3 id="d-name"></h3><button class="close" type="button" id="d-close" aria-label="Close">×</button></div>
+      <p class="detail-price" id="d-price"></p>
+      <div id="d-spec"></div>
+      <div class="plate-block"><div id="d-plate"></div><ul><li>Shaded: floor you occupy</li><li>Solid: lift and stair core</li><li>Dashed: toilets and pantry</li><li>Diagram, not to scale</li></ul></div>
+      <button class="btn" type="button" id="d-request"></button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(() => {
+"use strict";
+const $ = (s) => document.querySelector(s);
+const $$ = (s) => [...document.querySelectorAll(s)];
+const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+
+/* Listing data */
+const spaces = [
+  {id:"grove", name:"The Grove", area:"Gulshan", deal:"lease", value:3.2, price:"৳3.2 lakh / month", size:"4,200 sq ft", level:"Level 7 of 12", parking:"6 cars", use:"Office", power:"Full generator backup", lift:"2 passenger lifts", ready:"Ready to move", alt:["Brick office tower on a Gulshan corner","Empty office floor with a brick column and tall windows"], plan:0, sqft:4200, usable:"3,550 sq ft", dims:"70 × 60 ft", daylight:"Windows on 3 sides", fire:"2 stairs, alarm and extinguishers", toilets:"4 toilets, private to the floor, 1 pantry", service:"৳12 per sq ft a month", advance:"6 months’ rent"},
+  {id:"northline", name:"Northline Offices", area:"Banani", deal:"lease", value:2.8, price:"৳2.8 lakh / month", size:"3,100 sq ft", level:"Level 5 of 8", parking:"4 cars", use:"Office", power:"Generator backup", lift:"1 passenger lift", ready:"From January 2027", alt:["Concrete office block with deep sunshades","Empty compact office with a glass partition room"], plan:1, sqft:3100, usable:"2,600 sq ft", dims:"50 × 62 ft", daylight:"Windows on 2 sides", fire:"2 stairs and extinguishers", toilets:"2 toilets, private to the floor, 1 pantry", service:"৳10 per sq ft a month", advance:"6 months’ rent"},
+  {id:"atrium", name:"Terracotta House", area:"Dhanmondi", deal:"buy", value:4.6, price:"৳4.6 crore", size:"3,800 sq ft", level:"Ground and mezzanine", parking:"5 cars", use:"Showroom or retail", power:"Generator backup", lift:"Internal stair", ready:"Ready to move", alt:["Double-height showroom with a brick screen","Empty showroom interior with terrazzo floor"], plan:2, sqft:3800, usable:"3,400 sq ft", dims:"76 × 50 ft", daylight:"Full glass frontage", fire:"2 exits and extinguishers", toilets:"2 toilets, 1 pantry corner", service:"৳8 per sq ft a month", advance:"10% booking amount"},
+  {id:"civic", name:"Civic Square", area:"Motijheel", deal:"lease", value:2.4, price:"৳2.4 lakh / month", size:"2,600 sq ft", level:"Level 3 of 7", parking:"2 cars", use:"Office", power:"Partial generator backup", lift:"2 passenger lifts", ready:"Ready to move", alt:["Six-storey office building on a Motijheel street","Empty office floor with white columns"], plan:3, sqft:2600, usable:"2,150 sq ft", dims:"65 × 40 ft", daylight:"Windows on 2 sides", fire:"1 stair and extinguishers", toilets:"2 toilets, shared on the floor", service:"৳9 per sq ft a month", advance:"4 months’ rent"},
+  {id:"foundry", name:"Foundry Works", area:"Tejgaon", deal:"lease", value:3.7, price:"৳3.7 lakh / month", size:"6,500 sq ft", level:"Ground floor", parking:"8 cars", use:"Studio or warehouse", power:"Generator backup", lift:"Loading yard access", ready:"From February 2027", alt:["Converted brick warehouse with steel windows","Empty warehouse hall with steel roof trusses"], plan:4, sqft:6500, usable:"5,900 sq ft", dims:"100 × 65 ft", daylight:"High windows and roof lights", fire:"3 ground exits and extinguishers", toilets:"3 toilets, private, 1 pantry", service:"৳6 per sq ft a month", advance:"6 months’ rent"},
+  {id:"parkview", name:"Parkview House", area:"Gulshan", deal:"buy", value:6.2, price:"৳6.2 crore", size:"4,000 sq ft", level:"Level 9 of 10", parking:"6 cars", use:"Office", power:"Full generator backup", lift:"2 passenger lifts", ready:"Ready to move", alt:["Lakeside office building with planted balconies","Empty floor overlooking the lake"], plan:5, sqft:4000, usable:"3,350 sq ft", dims:"80 × 50 ft", daylight:"Lake side and 2 other sides", fire:"2 stairs, alarm and extinguishers", toilets:"3 toilets, private to the floor, 1 pantry", service:"৳14 per sq ft a month", advance:"10% booking amount"}
+];
+const img = (s, kind, small) => `assets/ai/${s.id}-${kind}${small ? "-s" : ""}.jpg`;
+const perSqft = (s) => "৳" + (Math.round(s.value * (s.deal === "lease" ? 1e5 : 1e7) / s.sqft / (s.deal === "lease" ? 1 : 100)) * (s.deal === "lease" ? 1 : 100)).toLocaleString("en-US") + (s.deal === "lease" ? " per sq ft a month" : " per sq ft");
+const dealLabel = (s) => s.deal === "lease" ? "For lease" : "For sale";
+const plans = [
+  {shell:"M4 4H116V50H88V76H4Z", let:"M8 8H112V46H84V72H8Z", core:[48,8,24,18], wet:[74,8,16,18]},
+  {shell:"M28 4H92V76H28Z", let:"M32 8H88V72H32Z", core:[32,50,22,22], wet:[56,56,16,16]},
+  {shell:"M4 10H116V70H4Z", let:"M8 14H92V66H8Z", core:[96,14,16,26], wet:[96,44,16,22]},
+  {shell:"M14 8H106V72H14Z", let:"M18 12H102V68H18Z", core:[18,12,18,22], wet:[18,52,18,16]},
+  {shell:"M2 8H118V72H92V60H2Z", let:"M6 12H114V68H96V56H6Z", core:[98,12,16,18], wet:[98,34,16,16]},
+  {shell:"M4 4H96L116 24V76H4Z", let:"M8 8H94L112 26V72H8Z", core:[8,50,24,22], wet:[34,58,18,14]}
+];
+const plate = (i) => { const p = plans[i], [a,b,c,d] = p.core, [e,f,g,h] = p.wet;
+  return `<svg class="plate" viewBox="0 0 120 80" aria-hidden="true"><path class="shell" d="${p.shell}"/><path class="let" d="${p.let}"/><rect class="core" x="${a}" y="${b}" width="${c}" height="${d}"/><rect class="wet" x="${e}" y="${f}" width="${g}" height="${h}"/></svg>`; };
+
+const goTo = (el) => el.scrollIntoView({behavior: reduced.matches ? "auto" : "smooth", block:"start"});
+
+/* Website links are placeholders in this single-page concept */
+$$("[data-site]").forEach(a => a.addEventListener("click", e => e.preventDefault()));
+const menuBtn = $("#menu-btn"), nav = $("#nav"), header = $(".header");
+const syncHeader = () => header.classList.toggle("over", scrollY < 24 && !nav.classList.contains("open"));
+addEventListener("scroll", syncHeader, {passive:true});
+const setMenu = (open) => { nav.classList.toggle("open", open); menuBtn.setAttribute("aria-expanded", String(open)); menuBtn.textContent = open ? "Close" : "Menu"; syncHeader(); };
+syncHeader();
+menuBtn.addEventListener("click", () => setMenu(!nav.classList.contains("open")));
+document.addEventListener("keydown", e => { if (e.key === "Escape" && nav.classList.contains("open")) { setMenu(false); menuBtn.focus(); } });
+document.addEventListener("click", e => { if (!e.target.closest(".header")) setMenu(false); });
+
+/* Broken images keep their frame and grey fill */
+document.addEventListener("error", e => { if (e.target.tagName === "IMG") e.target.classList.add("broken"); }, true);
+
+/* Listings */
+const grid = $("#grid");
+spaces.forEach(s => {
+  const card = document.createElement("article");
+  card.className = "card"; card.dataset.id = s.id;
+  card.innerHTML = `<button type="button">
+    <span class="media"><img src="${img(s,"ext",false)}" alt="${s.alt[0]}" loading="lazy" decoding="async"><span class="deal">${dealLabel(s)}</span></span>
+    <span class="price">${s.price}</span><span class="name">${s.name}, ${s.area}</span>
+    <span class="facts"><span><span>${perSqft(s)}</span><span>${s.size}</span><span>${s.level}</span><span>Parking: ${s.parking}</span></span><span>${plate(s.plan)}</span></span>
+    <span class="open">View floor plate and details</span></button>`;
+  card.querySelector("button").addEventListener("click", () => openDetail(s));
+  grid.append(card);
+});
+
+/* Search */
+const budgets = {
+  lease:[["any","Any monthly rent"],["3","Up to ৳3 lakh a month"],["4","Up to ৳4 lakh a month"]],
+  buy:[["any","Any price"],["5","Up to ৳5 crore"],["7","Up to ৳7 crore"]]
+};
+const deal = () => $('input[name="deal"]:checked').value;
+function syncSearch() {
+  const d = deal(), selling = d === "sell";
+  $("#f-area").hidden = selling; $("#f-budget").hidden = selling; $("#sell-note").hidden = !selling;
+  $("#s-submit").textContent = selling ? "Request a valuation" : "Show spaces";
+  if (!selling) $("#s-budget").replaceChildren(...budgets[d].map(([v,t]) => new Option(t, v)));
+}
+$$('input[name="deal"]').forEach(r => r.addEventListener("change", syncSearch));
+syncSearch();
+
+function clearFilters() {
+  $$(".card").forEach(c => c.hidden = false);
+  grid.classList.remove("all");
+  $("#results").hidden = true; $("#empty").hidden = true;
+}
+$("#search").addEventListener("submit", e => {
+  e.preventDefault();
+  const d = deal();
+  if (d === "sell") return startRequest("sell");
+  const area = $("#s-area").value, budget = $("#s-budget").value;
+  let count = 0;
+  spaces.forEach(s => {
+    const match = s.deal === d && (area === "all" || s.area === area) && (budget === "any" || s.value <= Number(budget));
+    grid.querySelector(`[data-id="${s.id}"]`).hidden = !match;
+    if (match) count++;
+  });
+  grid.classList.add("all");
+  $("#results").hidden = false; $("#empty").hidden = count > 0;
+  const noun = count === 1 ? "space" : "spaces";
+  $("#results-text").textContent = `${count} ${noun} to ${d}${area === "all" ? "" : " in " + area}`;
+  goTo($("#spaces"));
+});
+$("#show-all").addEventListener("click", clearFilters);
+$("#empty-clear").addEventListener("click", clearFilters);
+$("#empty-request").addEventListener("click", () => startRequest(deal()));
+
+
+/* Space detail */
+const dialog = $("#detail");
+let current = null;
+function showPhoto(s, i) {
+  const main = $("#d-img"); main.classList.remove("broken");
+  main.src = img(s, i ? "int" : "ext", false); main.alt = s.alt[i];
+  $$("#d-thumbs button").forEach((b, n) => b.setAttribute("aria-pressed", String(n === i)));
+}
+function openDetail(s) {
+  current = s;
+  $("#d-name").textContent = `${s.name}, ${s.area}`;
+  $("#d-price").textContent = `${dealLabel(s)}: ${s.price}`;
+  const group = (title, rows) => `<h4>${title}</h4><dl class="spec">${rows.map(([k,v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>`;
+  $("#d-spec").innerHTML =
+    group("Costs", [["Rate", perSqft(s)], ["Service charge", s.service], [s.deal === "lease" ? "Advance" : "Booking", s.advance]]) +
+    group("The floor", [["Use", s.use], ["Listed size", s.size], ["Usable area", s.usable], ["Overall", s.dims], ["Level", s.level], ["Available", s.ready]]) +
+    group("The six checks", [["Lifts", s.lift], ["Power backup", s.power], ["Parking", s.parking], ["Daylight", s.daylight], ["Fire safety", s.fire], ["Toilets", s.toilets]]);
+  $("#d-plate").innerHTML = plate(s.plan);
+  $("#d-thumbs").replaceChildren(...["ext","int"].map((kind, i) => {
+    const b = document.createElement("button"); b.type = "button";
+    b.setAttribute("aria-label", i ? "Show interior photo" : "Show exterior photo");
+    b.innerHTML = `<img src="${img(s,kind,true)}" alt="">`;
+    b.addEventListener("click", () => showPhoto(s, i));
+    return b;
+  }));
+  showPhoto(s, 0);
+  $("#d-request").textContent = "Request a visit to this space";
+  dialog.showModal();
+  dialog.scrollTop = 0;
+}
+$("#d-close").addEventListener("click", () => dialog.close());
+dialog.addEventListener("click", e => { if (e.target === dialog) dialog.close(); });
+$("#d-request").addEventListener("click", () => { dialog.close(); startRequest(current.deal, current); });
+
+/* Request form: keeps the chosen space */
+let chosen = null;
+const active = () => chosen && chosen.deal === $("#route").value ? chosen : null;
+const copy = {
+  lease:{title:"Request a visit", need:"What do you need?"},
+  buy:{title:"Request a visit", need:"What do you need?"},
+  sell:{title:"Request a valuation", need:"Where is the property and how large is it?"}
+};
+function syncForm() {
+  const route = $("#route").value;
+  const space = active();
+  $("#chosen-note").hidden = !chosen || Boolean(space);
+  if (chosen && !space) $("#chosen-note").textContent = `${chosen.name} is ${dealLabel(chosen).toLowerCase()}, so it is not part of this request. Choose "${chosen.deal === "buy" ? "Buy" : "Lease"} a space" to add it back.`;
+  $("#form-title").textContent = copy[route].title;
+  $("#need-label").textContent = space ? "Anything we should know? (optional)" : copy[route].need;
+  $("#date-field").hidden = route === "sell";
+  $("#timing-field").hidden = $("#tenant-field").hidden = route !== "sell";
+  $("#next-steps").innerHTML = (route === "sell"
+    ? ["We call to understand the property.", "We visit and review the papers.", "You get a valuation in writing."]
+    : ["We call to confirm the space and time.", "You visit and run the six checks.", "You get the terms in writing."]
+  ).map(t => `<li>${t}</li>`).join("");
+  $("#chosen").hidden = !space;
+  if (space) {
+    $("#chosen-img").src = img(chosen, "ext", true);
+    $("#chosen-name").textContent = `${chosen.name}, ${chosen.area}`;
+    $("#chosen-meta").textContent = `${chosen.price} · ${chosen.size}`;
+  }
+}
+function panel(name) { ["form","review","done"].forEach(id => $("#" + id).hidden = id !== name); }
+function startRequest(route, space) {
+  $("#route").value = route; chosen = space || null; panel("form"); syncForm();
+  goTo($("#request")); $("#name").focus({preventScroll:true});
+}
+$$("[data-request]").forEach(b => b.addEventListener("click", () => startRequest(b.dataset.request)));
+$("#route").addEventListener("change", syncForm);
+$("#chosen-remove").addEventListener("click", () => { chosen = null; syncForm(); $("#route").focus(); });
+const today = new Date(); $("#date").min = new Date(today - today.getTimezoneOffset() * 6e4).toISOString().slice(0,10);
+
+function check(id, message) {
+  const input = $("#" + id), error = $("#" + id + "-error");
+  error.textContent = message; error.hidden = !message;
+  input.setAttribute("aria-invalid", String(Boolean(message)));
+  if (message) input.setAttribute("aria-describedby", id + "-error"); else input.removeAttribute("aria-describedby");
+  return message ? input : null;
+}
+$("#form").addEventListener("submit", e => {
+  e.preventDefault();
+  const v = (id) => $("#" + id).value.trim();
+  const digits = v("phone").replace(/\D/g, "").length;
+  const bad = [
+    check("name", v("name") ? "" : "Enter your name."),
+    check("phone", /^[+\d\s()-]+$/.test(v("phone")) && digits >= 7 ? "" : "Enter a phone number with at least 7 digits."),
+    check("email", !v("email") || $("#email").validity.valid ? "" : "Enter a valid email address, or leave it empty."),
+    check("need", active() || v("need") ? "" : "Add a short description.")
+  ].filter(Boolean);
+  if (bad.length) return bad[0].focus();
+  const rows = [["Request", $("#route").selectedOptions[0].text]];
+  if (active()) rows.push(["Space", `${chosen.name}, ${chosen.area}`]);
+  rows.push(["Name", v("name")], ["Phone", v("phone")]);
+  if (v("email")) rows.push(["Email", v("email")]);
+  if ($("#route").value === "sell") rows.push(["Selling", v("timing")], ["Rented out", v("tenant")]);
+  if ($("#route").value !== "sell" && v("date")) rows.push(["Visit date", new Date(v("date") + "T00:00").toLocaleDateString("en-GB", {day:"numeric", month:"long", year:"numeric"})]);
+  if (v("need")) rows.push(["Notes", v("need")]);
+  $("#review-list").replaceChildren(...rows.map(([k, value]) => {
+    const row = document.createElement("div"), dt = document.createElement("dt"), dd = document.createElement("dd");
+    dt.textContent = k; dd.textContent = value; row.append(dt, dd); return row;
+  }));
+  panel("review"); $("#review h3").focus();
+});
+$("#edit").addEventListener("click", () => { panel("form"); $("#name").focus(); });
+$("#confirm").addEventListener("click", () => {
+  const about = active() ? ` about ${chosen.name}` : "";
+  $("#done-text").textContent = `An Atria advisor will call ${$("#phone").value.trim()}${about}.`;
+  panel("done"); $("#done h3").focus();
+});
+$("#restart").addEventListener("click", () => { $("#form").reset(); chosen = null; ["name","phone","email","need"].forEach(id => check(id, "")); panel("form"); syncForm(); $("#name").focus(); });
+syncForm();
+
+/* Mobile request bar: hidden over the hero, the form and the footer */
+const away = new Set();
+const stickWatch = new IntersectionObserver(entries => {
+  entries.forEach(e => e.isIntersecting ? away.add(e.target) : away.delete(e.target));
+  $("#stick").hidden = away.size > 0;
+}, {rootMargin:"-90px 0px 0px 0px"});
+[$("#hero"), $("#request"), $(".footer")].forEach(el => stickWatch.observe(el));
+$("#stick-btn").addEventListener("click", () => { goTo($("#request")); $("#form-title").setAttribute("tabindex", "-1"); $("#form-title").focus({preventScroll:true}); });
+
+/* Approach image switcher */
+const stepButtons = $$(".steps button"), stepImages = $$(".approach-media img");
+stepButtons.forEach((button, i) => ["click","focus","mouseenter"].forEach(type => button.addEventListener(type, () => {
+  stepButtons.forEach((b, n) => b.setAttribute("aria-pressed", String(n === i)));
+  stepImages.forEach((m, n) => m.classList.toggle("active", n === i));
+})));
+
+/* About scene.
+   Progress starts as the section enters the screen, so there is no empty scroll.
+   A critically damped spring keeps velocity continuous between mouse-wheel steps.
+   Only transform and opacity are written each frame. */
+const about = $("#about");
+const title = $("#about-title");
+title.setAttribute("aria-label", title.textContent);
+title.innerHTML = title.textContent.split(" ").map(w => `<span aria-hidden="true">${w}</span>`).join(" ");
+const words = [...title.children];
+const cards = $$(".checks li");
+const wide = matchMedia("(min-width: 961px) and (min-height: 680px)");
+const clamp = (n) => Math.min(1, Math.max(0, n));
+const smooth = (n) => n * n * (3 - 2 * n);
+let top = 0, span = 1, x = 0, velocity = 0, target = 0, frame = 0, last = 0;
+
+function measure() {
+  const lead = innerHeight * .85;
+  top = about.offsetTop - lead;
+  span = Math.max(1, wide.matches ? about.offsetHeight - innerHeight + lead : about.offsetHeight * .7);
+}
+function paint(p) {
+  words.forEach((word, i) => word.style.opacity = (.28 + .72 * clamp((p - i * .05) / .24)).toFixed(3));
+  const columns = wide.matches ? 3 : 2;
+  cards.forEach((card, i) => {
+    const column = i % columns, row = Math.floor(i / columns);
+    const e = smooth(clamp((p - .1 - column * .06 - row * .12) / .38));
+    const distance = wide.matches ? 140 + column * 36 : 40;
+    card.style.transform = `translate3d(0,${((1 - e) * distance).toFixed(2)}px,0)`;
+    card.style.opacity = e.toFixed(3);
+  });
+}
+function tick(now) {
+  let dt = Math.min((now - last) / 1000, .05); last = now;
+  const stiffness = 110, damping = 2 * Math.sqrt(stiffness);
+  while (dt > 0) {
+    const h = Math.min(dt, 1 / 120);
+    velocity += (stiffness * (target - x) - damping * velocity) * h;
+    x += velocity * h; dt -= h;
+  }
+  if (Math.abs(target - x) < .0004 && Math.abs(velocity) < .004) { x = target; velocity = 0; frame = 0; }
+  else frame = requestAnimationFrame(tick);
+  paint(clamp(x));
+}
+function onScroll() {
+  target = clamp((scrollY - top) / span);
+  if (!frame) { last = performance.now(); frame = requestAnimationFrame(tick); }
+}
+function setScene() {
+  cancelAnimationFrame(frame); frame = 0; velocity = 0;
+  removeEventListener("scroll", onScroll);
+  about.classList.toggle("motion", !reduced.matches && wide.matches);
+  if (reduced.matches) { [...words, ...cards].forEach(el => { el.style.opacity = ""; el.style.transform = ""; }); return; }
+  measure(); x = target = clamp((scrollY - top) / span); paint(x);
+  addEventListener("scroll", onScroll, {passive:true});
+}
+setScene();
+reduced.addEventListener("change", setScene);
+wide.addEventListener("change", setScene);
+new ResizeObserver(() => { if (!reduced.matches) { measure(); onScroll(); } }).observe(document.body);
+})();
+</script>
+</body>
+</html>
